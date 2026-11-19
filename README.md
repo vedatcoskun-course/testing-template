@@ -21,7 +21,7 @@
 
 ## What this repository is for
 
-This is your individual term project repository. You will use it to submit your proposal, a checkpoint every week and your final tool + report (dates: see Deadlines). The project is **individual** and counts for **60% of your final grade**.
+This is your individual term project repository. You will use it to submit your proposal, a checkpoint every week and your complete tool + report (dates: see Deadlines). The project is **individual** and counts for **60% of your course grade** (the final exam is the other 40%).
 
 ---
 
@@ -59,7 +59,7 @@ This table is the only place where dates are kept. Issues refer to it; if a date
 | Checkpoint 3 | **Sat 5 Dec 2026** (Wk 11) | Your CP3 row in `report/plan.md` |
 | Checkpoint 4 | **Sat 12 Dec 2026** (Wk 12) | Your CP4 row in `report/plan.md`; the "Hidden-target run" section of this README states exactly what your tool needs |
 | Checkpoint 5 | **Sat 19 Dec 2026** (Wk 13) | Your CP5 row in `report/plan.md`; a first version of `report/final_report.pdf` |
-| Final | **Tue 22 Dec 2026** (Wk 14) | Complete tool, test results, `report/final_report.pdf`, this README filled in; hidden-target run and 5-minute defence in class |
+| Project Presentation | **Tue 22 Dec 2026** (Wk 14) | Complete tool, test results, `report/final_report.pdf`, this README filled in; hidden-target run and 5-minute project presentation in class |
 
 Every checkpoint closes on **Saturday at 23:59**. For each one, write `report/checkpoints/cpN.md` (N = 1…5) with the headings **Done · Evidence · Time spent · Next · AI use**, and keep `report/ai_log.md` up to date. Each checkpoint is sized for 6–8 hours of work per week, AI assistance included. Commits after a deadline count for the next checkpoint.
 
@@ -92,7 +92,7 @@ Use AI assistants as much as you like, but use them in small steps, not one prom
 
 1. `report/ai_log.md` — for each step, what you asked, what you got, what you changed and why.
 2. A commit history that shows your work growing over the weeks, not one large dump. Commit every time you make meaningful progress.
-3. Being able to explain and modify any part of your code when asked — at the checkpoints, at the hidden-target run (done live in class) and at the final defence.
+3. Being able to explain and modify any part of your code when asked — at the checkpoints, at the hidden-target run (done live in class) and at the project presentation.
 
 A large AI-generated tool with little of your own work scores low; a modest tool with a lot of your own work scores high.
 
