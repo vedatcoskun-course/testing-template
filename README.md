@@ -56,12 +56,12 @@ This table is the only place where dates are kept. Issues refer to it; if a date
 | Weekly plan and README v2 | **Mon 16 Nov 2026, 18:00** | `report/plan.md` (your rows for CP1–CP5) and the updated "What the tool does" section of this README |
 | Checkpoint 1 | **Sat 21 Nov 2026, 23:59** (Week 8) | Your CP1 row in `report/plan.md`: a working prototype in `src/`, at least one test in `tests/`, `report/checkpoints/cp1.md` |
 | Checkpoint 2 | **Sun 29 Nov 2026, 17:59** (Week 9) | Your CP2 row in `report/plan.md` |
-| Checkpoint 3 | **Sun 6 Dec 2026, 17:59** (Week 10) | Your CP3 row in `report/plan.md` |
+| Checkpoint 3 | **Sun 6 Dec 2026, 18:00** (Week 10) | Your CP3 row in `report/plan.md` |
 | Checkpoint 4 | **Sun 13 Dec 2026, 17:59** (Week 11) | Your CP4 row in `report/plan.md`; the "Hidden-target run" section of this README states exactly what your tool needs |
 | Checkpoint 5 | **Sun 20 Dec 2026, 17:59** (Week 12) | Your CP5 row in `report/plan.md`; a first version of `report/final_report.pdf` |
 | Project Presentation | **Tue 22 Dec 2026** (Week 13) | Complete tool, test results, `report/final_report.pdf`, this README filled in; hidden-target run and 5-minute project presentation in class |
 
-From Checkpoint 2 on, every checkpoint closes on **Sunday at 17:59** (Checkpoint 1 closed on Saturday 21 November at 23:59). For each one, write `report/checkpoints/cpN.md` (N = 1…5) with the headings **Done · Evidence · Time spent · Next · AI use**, and keep `report/ai_log.md` up to date. Each checkpoint is sized for 6–8 hours of work per week, AI assistance included. Commits after a deadline count for the next checkpoint.
+From Checkpoint 2 on, every checkpoint closes on **Sunday at 17:59** (Checkpoint 1 closed on Saturday 21 November at 23:59; **Checkpoint 3 closes on Sunday 6 December at 18:00**). For each one, write `report/checkpoints/cpN.md` (N = 1…5) with the headings **Done · Evidence · Time spent · Next · AI use**, and keep `report/ai_log.md` up to date. Each checkpoint is sized for 6–8 hours of work per week, AI assistance included. Commits after a deadline count for the next checkpoint.
 
 **Live demos every week.** In every Tuesday class, some students show their latest checkpoint live, chosen in class: they run the tool with the one command in this README and answer two or three questions about the code. Everyone must be ready every week; the demo is part of the checkpoint mark.
 
