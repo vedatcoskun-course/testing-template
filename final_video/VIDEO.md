@@ -10,6 +10,8 @@ The video shows your testing tool and its target as they are on `main` when you 
 You will record the video with Zoom. Zoom records to your computer, also with a free account. Your computer's screen
 (your terminal and your editor) and your face appear side by side in the same recording.
 
+![Example layout: your shared screen on the left, your camera with the course background on the right](example_layout.png)
+
 ## A. Set-up (once, about 10 minutes)
 
 1. Install the Zoom app on your computer and sign in with a free Zoom account.
@@ -46,7 +48,7 @@ You will record the video with Zoom. Zoom records to your computer, also with a 
 2. On your computer, start the meeting with **New Meeting**. Your camera and your microphone must be on.
 3. Open a terminal in the folder of your repository. Click **Share Screen** and share your whole screen. In the
    recording, your screen will be large, and your face with the course background will be next to it. Your name on
-   the background must be readable.
+   the background must be readable. See `final_video/example_layout.png`.
 4. Click **Record → Record on this Computer**.
 5. Look at the camera and say the opening sentences:
    > "My name is ‹First Last›. I am a ‹Software / Computer› Engineering student at Istanbul Atlas University.
