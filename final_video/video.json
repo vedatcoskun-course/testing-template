@@ -2,7 +2,7 @@
   "_how_to_fill_this_in": [
     "Copy this file to report/demos/video.json in your repository.",
     "final_url: the YouTube link of your final video (final_video/VIDEO.md). The video must be Unlisted.",
-    "Due Tuesday 22 December 2026, 11:30. Save your thumbnail next to this file as report/demos/thumbnail.png.",
+    "Due Tuesday 22 December 2026, 23:59. Save your thumbnail next to this file as report/demos/thumbnail.png.",
     "Commit and push this file to main from the terminal of your own computer.",
     "You may delete this block after you read it. The checker ignores it."
   ],

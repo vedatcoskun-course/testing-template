@@ -1,6 +1,6 @@
 # The Final Video: How to Record and Upload It
 
-**Due: Tuesday 22 December 2026, 11:30** (before the lecture).
+**Due: Tuesday 22 December 2026, 23:59.**
 
 The final video is your project presentation and your defence. The video must be at most 5 minutes long. You must
 record the video in one take, without cuts. The video is recorded in English.
@@ -127,7 +127,7 @@ You will record the video with Zoom. Zoom records to your computer, also with a 
 5. Copy `final_video/video.json` to `report/demos/video.json` in your repository and write the link in its
    `final_url` field.
 6. Save your thumbnail PNG as `report/demos/thumbnail.png`.
-7. You must commit and push from the terminal of your own computer, to `main`, by **Tuesday 22 December, 11:30**.
+7. You must commit and push from the terminal of your own computer, to `main`, by **Tuesday 22 December, 23:59**.
 
 ## D. Be careful
 
